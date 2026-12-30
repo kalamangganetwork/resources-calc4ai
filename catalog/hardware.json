@@ -1,0 +1,5 @@
+[
+ {"name":"Generic CPU workstation 32 GiB RAM","ram_available_gib":24,"vram_available_gib":0,"cpu_bandwidth_gib_s":35,"gpu_bandwidth_gib_s":300,"cpu_runtime_gib":2,"gpu_runtime_gib":1.5,"os_reserve_gib":0},
+ {"name":"Generic workstation 64 GiB RAM + 4 GiB VRAM","ram_available_gib":48,"vram_available_gib":3.5,"cpu_bandwidth_gib_s":45,"gpu_bandwidth_gib_s":100,"cpu_runtime_gib":2,"gpu_runtime_gib":1.5,"os_reserve_gib":0},
+ {"name":"Generic workstation 64 GiB RAM + 24 GiB VRAM","ram_available_gib":48,"vram_available_gib":22,"cpu_bandwidth_gib_s":50,"gpu_bandwidth_gib_s":700,"cpu_runtime_gib":2,"gpu_runtime_gib":2,"os_reserve_gib":0}
+]

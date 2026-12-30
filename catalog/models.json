@@ -1,0 +1,8 @@
+[
+ {"name":"Generic Dense 3B Q4 profile","parameters_b":3,"effective_bits":4.5,"layers":28,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2},
+ {"name":"Generic Dense 8B Q4 profile","parameters_b":8,"effective_bits":4.5,"layers":32,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2},
+ {"name":"Generic Dense 14B Q4 profile","parameters_b":14,"effective_bits":4.5,"layers":40,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2},
+ {"name":"Generic Dense 27B Q4 profile","parameters_b":27,"effective_bits":4.5,"layers":48,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2},
+ {"name":"Generic Dense 32B Q4 profile","parameters_b":32,"effective_bits":4.5,"layers":64,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2},
+ {"name":"Generic Dense 70B Q4 profile","parameters_b":70,"effective_bits":4.5,"layers":80,"kv_heads":8,"head_dim":128,"context_tokens":8192,"parallel_sequences":1,"kv_bytes":2}
+]
